@@ -1,4 +1,10 @@
-streamlit
-groq
-Pillow
-pypdf
+
+streamlit>=1.40.0
+groq>=0.11.0
+Pillow>=10.0.0
+python-pptx>=0.6.23
+lxml>=4.9.0
+pypdf>=4.0.0
+ddgs>=9.0.0
+duckduckgo-search>=6.0.0
+
